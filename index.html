@@ -708,8 +708,9 @@ html, body { height: 100%; margin: 0; }
   background: none; border: 0;
 }
 .duel.b916 #hand .kod-card {
-  flex: 0 0 calc(198px * var(--u));
-  width: calc(198px * var(--u));
+  flex: 1 1 0; min-width: 0;
+  max-width: calc(198px * var(--u));
+  width: auto;
 }
 .duel.b916 #log-toggle {
   position: absolute; z-index: 9; top: calc(var(--oy) + 6px * var(--u));
